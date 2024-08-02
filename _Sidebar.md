@@ -1,2 +1,2 @@
 - 文档
-  - [test](https://github.com/alibaba/spring-cloud-alibaba/wiki/test)
+  - [test](https://github.com/zwqgkd/one-pass/wiki/test)
